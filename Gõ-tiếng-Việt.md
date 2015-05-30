@@ -10,6 +10,8 @@ sudo apt-get install ibus-unikey
 
 Sau đó vào Settings > Input Sources, nhấn dấu cộng và chọn Unikey để thêm vào danh sách các bộ gõ active. Mỗi khi muốn gõ tiếng Việt, nhấn tổ hợp phím <kbd>Super</kbd> + <kbd>Space</kbd>.
 
+TODO: Thêm hình.
+
 ## AVIM
 
 Nếu tất cả các phương án trên đều không được thì có thể cài tạm bộ gõ AVIM dưới dạng extension chỉ chạy riêng cho Firefox và Chrome.
