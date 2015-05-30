@@ -5,6 +5,11 @@
 Nhấn F1 khi đang ở desktop để mở ra chương trình Help của Ubuntu. Nó sẽ hướng dẫn bạn về các tính năng cơ bản nhất của Ubuntu (cụ thể là giao diện Unity).
 
 ### Man page
+
+```
+TODO Tách ra một trang riêng
+```
+
 Ubuntu cũng như các hệ điều hành thuộc dòng Unix khác có một hệ thống tài liệu hướng dẫn sử dụng ngay trong máy khá chi tiết gọi là **man page** (manual page). Để xem một trang man thì bạn mở terminal, gõ `man <tên của manpage bạn muốn xem>`, VD:
 
 ```bash
