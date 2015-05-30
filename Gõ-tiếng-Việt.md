@@ -14,7 +14,9 @@ TODO: Thêm hình.
 
 ## AVIM
 
-Nếu tất cả các phương án trên đều không được thì có thể cài tạm bộ gõ AVIM dưới dạng extension chỉ chạy riêng cho Firefox và Chrome.
+Nếu tất cả các phương án trên đều không được thì có thể cài tạm bộ gõ AVIM dưới dạng extension có thể chạy trên Firefox, Chrome, Thunderbird và một số ứng dụng khác của Mozilla.
 
-- Cho Firefox: https://addons.mozilla.org/en-US/firefox/addon/avim/
-- Cho Chrome: https://chrome.google.com/webstore/detail/avim-vietnamese-input-met/opgbbffpdglhkpglnlkiclakjlpiedoh?hl=en
+- Firefox: https://addons.mozilla.org/en-US/firefox/addon/avim/
+- Chrome: https://chrome.google.com/webstore/detail/avim-vietnamese-input-met/opgbbffpdglhkpglnlkiclakjlpiedoh?hl=en
+- Thunderbird: https://addons.mozilla.org/en-us/thunderbird/addon/avim/
+- Trang chủ AVIM: http://avim.1ec5.org/
