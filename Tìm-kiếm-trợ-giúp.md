@@ -36,7 +36,7 @@ Các man page được chia thành các section giống như sách hướng dẫ
 
 Thường thì không cần phải nêu section khi dùng man nhưng nếu có 2 trang man trùng tên nhưng thuộc 2 section khác nhau thì có thể viết chèn số section để chỉ rõ ra:
 
-```
+```bash
 # 2 lệnh sau sẽ ra 2 trang khác nhau
 man 1 dirname
 man 3 dirname
@@ -44,7 +44,7 @@ man 3 dirname
 
 Nếu bạn không biết chính xác trang muốn xem thì có thể dùng `man -k` (tương đương với lệnh `appropos`) để tìm kiếm trong kho dữ liệu của man:
 
-```
+```bash
 man -k copy
 ```
 
