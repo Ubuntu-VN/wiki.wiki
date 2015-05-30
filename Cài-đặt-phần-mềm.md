@@ -40,3 +40,7 @@ dpkg -L firefox | less
 ```
 TODO To be written
 ```
+
+## Tham khảo thêm
+
+- https://help.ubuntu.com/community/InstallingSoftware
