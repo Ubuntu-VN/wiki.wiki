@@ -38,6 +38,8 @@ Thường thì không cần phải nêu section khi dùng man nhưng nếu có 2
 
 ```
 # 2 lệnh sau sẽ ra 2 trang khác nhau
+man 1 dirname
+man 3 dirname
 ```
 
 Nếu bạn không biết chính xác trang muốn xem thì có thể dùng `man -k` (tương đương với lệnh `appropos`) để tìm kiếm trong kho dữ liệu của man:
