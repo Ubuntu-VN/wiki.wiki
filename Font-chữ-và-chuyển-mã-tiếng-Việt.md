@@ -16,7 +16,7 @@ Nếu gặp rắc rối về việc hiển thị phông chữ tiếng Việt có
 fc-cache -vf ~/.local/share/fonts
 ```
 
-Nếu bạn sử dụng các phông phổ biến khác như các phông trong gói [[Core fonts for the Web|http://en.wikipedia.org/wiki/Core_fonts_for_the_Web]] của Microsoft, bạn có thể cài đặt gói **ttf-mscorefonts-installer** bằng câu lệnh sau:
+Nếu bạn sử dụng các phông phổ biến khác như các phông trong gói [[Core fonts for the Web|http://en.wikipedia.org/wiki/Core_fonts_for_the_Web]] (Arial, Times New Roman,...) của Microsoft, bạn có thể cài đặt gói **ttf-mscorefonts-installer** bằng câu lệnh sau:
 
 ```
 sudo apt-get install ttf-mscorefonts-installer
