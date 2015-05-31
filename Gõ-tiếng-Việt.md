@@ -52,7 +52,7 @@ im-config -n fcitx
 
 # Nếu bạn dùng Ubuntu 14.04 hoặc một distro dựa trên
 # bản đó thì phải cài thủ công một file nữa do gói 
-# cài đặt của repo bị thiếu.
+# cài đặt của repo bị thiếu. Các bản sau không bị.
 sudo wget https://raw.githubusercontent.com/fcitx/fcitx-unikey/ccffd3b77b78312f135f3958c9a4db7e98562e11/src/fcitx-unikey.desc -O /usr/share/fcitx/configdesc/fcitx-unikey.desc
 ```
 
