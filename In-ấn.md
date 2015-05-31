@@ -2,7 +2,5 @@ Nếu bạn đang cân nhắc mua máy in thì nên tránh tuyệt đối hãng 
 
 - Tham khảo mức độ tương thích của các dòng máy in trên thị trường: http://www.openprinting.org/printers
 
-```
-TODO
-- Hướng dẫn cài driver máy in Canon
-```
+
+> **TODO:** Hướng dẫn cài driver máy in Canon
