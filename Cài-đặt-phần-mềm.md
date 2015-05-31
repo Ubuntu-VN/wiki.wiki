@@ -6,7 +6,7 @@ TODO To be written
 
 ## Hệ thống gói phần mềm
 
-Hệ thống ứng dụng của Ubuntu gọi là repository (kho phần mềm). Ở đây, phần mềm được phân ra làm các gói (package), lưu trên các server đảm bảo của Canonical. Các gói này nói chung là an toàn vì đã được kiểm duyệt bởi cộng đồng và được ký điện tử bởi các thành viên chủ chốt nên yên tâm là không bao giờ có virus. Dưới đây là một số lệnh cơ bản để làm việc với package:
+Hệ thống ứng dụng của Ubuntu gọi là repository (kho phần mềm). Ở đây, phần mềm được phân ra làm các gói (package), lưu trên các server đảm bảo của Canonical. Các gói này nói chung là an toàn vì đã được kiểm duyệt bởi cộng đồng và được ký điện tử bởi các thành viên chủ chốt nên yên tâm là không bao giờ có virus. Dưới đây là một số lệnh cơ bản để làm việc với package (xem trang [[Dòng lệnh]] nếu bạn chưa biết dùng lệnh):
 
 ```bash
 # Cập nhật danh sách gói từ server. Nên chạy trước các thao tác khác.
