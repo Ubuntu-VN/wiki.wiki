@@ -1,4 +1,4 @@
-> **SUGGESTION:** Merge với trang Gõ tiếng Việt thành trang Tiếng Việt?
+> **SUGGESTION:** Merge với trang [[Gõ tiếng Việt]] thành trang [[Tiếng Việt]]?
 
 ## Phông chữ
 
