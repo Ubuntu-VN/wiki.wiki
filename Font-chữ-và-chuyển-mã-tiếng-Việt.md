@@ -12,7 +12,7 @@ fc-cache -vf ~/.local/share/fonts
 
 ### Cài đặt các font Times New Roman, Arial,...
 
-Ubuntu mặc định không đi kèm các font thuộc bộ [[Core fonts for the Web|http://en.wikipedia.org/wiki/Core_fonts_for_the_Web]] của Microsoft vì chúng không có giấy phép tự do nguồn mở. Thay vào đó, nó có bộ font Liberation thay thế hoàn toàn tương đương về kích thước nên các tài liệu không bị dàn lại trang.
+Ubuntu mặc định không đi kèm các font thuộc bộ [[Core fonts for the Web|http://en.wikipedia.org/wiki/Core_fonts_for_the_Web]] của Microsoft vì chúng không có giấy phép tự do nguồn mở. Thay vào đó, nó có bộ font [Liberation](http://en.wikipedia.org/wiki/Liberation_fonts) thay thế hoàn toàn tương đương về kích thước nên các tài liệu không bị dàn lại trang.
 
 Nếu bạn vẫn muốn dùng đúng font của Microsoft thì có thể tự copy từ Windows qua hoặc cài tự động như sau:
 
