@@ -44,7 +44,7 @@ Phím tắt | Ý nghĩa
 <kbd>Alt</kbd> + <kbd>F</kbd>| nhảy con trỏ 1 từ về phía sau
 <kbd>Alt</kbd> + <kbd>D</kbd>| xóa 1 từ đằng sau con trỏ
 <kbd>Alt</kbd> + <kbd>Backspace</kbd>| xóa 1 từ đằng trước con trỏ
-<kbd>Ctrl</kbd> + <kbd>R</kbd>| tìm kiếm trong history. Chỉ cần gõ một vài ký tự của một lệnh đã dùng, nhấn Ctrl + R liên tục đến khi tìm thấy đúng lệnh đó rồi Enter để chạy nó.
+<kbd>Ctrl</kbd> + <kbd>R</kbd>| tìm kiếm trong history. Chỉ cần gõ một vài ký tự của một lệnh đã dùng, nhấn <kbd>Ctrl</kbd> + <kbd>R</kbd> liên tục đến khi tìm thấy đúng lệnh đó rồi Enter để chạy nó.
 
 ```
 TODO Viết về console và phân biệt vs terminal
