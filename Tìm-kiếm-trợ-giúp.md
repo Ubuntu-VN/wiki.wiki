@@ -64,4 +64,4 @@ Một vài trang man đáng chú ý:
 - Dịch vụ hỏi đáp cộng đồng trực tuyến của Canonical: http://askubuntu.com/
 - Dịch vụ tương tự của Ubuntu-VN: http://ask.ubuntu-vn.org/
 - Nhóm Facebook của Ubuntu-VN: https://www.facebook.com/groups/foss.vn/
-- Chat trực tiếp thông qua IRC, kênh #ubuntu-vn trên mạng Freenode.
+- Chat trực tiếp thông qua IRC: kênh **#ubuntu-vn** trên mạng **Freenode**, https://kiwiirc.com/client/irc.freenode.net/#ubuntu-vn.
