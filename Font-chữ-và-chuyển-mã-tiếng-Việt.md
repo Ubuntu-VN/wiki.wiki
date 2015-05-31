@@ -6,7 +6,7 @@ SUGGESTION Merge với trang Gõ tiếng Việt thành trang Tiếng Việt?
 
 ### Cài đặt font bằng tay
 
-Nếu gặp rắc rối về việc hiển thị phông chữ tiếng Việt có thể bạn chưa cài phông thích hợp. Để cài đặt font chữ, bạn mở Thư mục chính (Home), nhấn Ctrl + H để hiện những thư mục ẩn (Những thư mục có tên bắt đầu bằng dấu '.'), tiếp đó bạn vào thư mục `.local/share/fonts`, download hoặc chép tệp phông chữ vào thư mục này. Sau đó chạy lệnh sau:
+Nếu gặp rắc rối về việc hiển thị phông chữ tiếng Việt có thể bạn chưa cài phông thích hợp. Để cài đặt font chữ, bạn mở Thư mục chính (Home), nhấn Ctrl + H để hiện những thư mục ẩn (Những thư mục có tên bắt đầu bằng dấu '.'), tiếp đó bạn vào thư mục `.local/share/fonts` download hoặc chép tệp phông chữ vào thư mục này (nếu chưa có thư mục `fonts` bạn có thể tạo ra thư mục này). Sau đó chạy lệnh sau:
 
 ```
 fc-cache -vf ~/.local/share/fonts
