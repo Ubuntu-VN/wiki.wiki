@@ -8,9 +8,10 @@ IBus là một phần mềm quản lý các bộ gõ, ngoài Unikey ra thì còn
 sudo apt-get install ibus-unikey
 ```
 
-Sau đó vào Settings > Input Sources, nhấn dấu cộng và chọn Unikey để thêm vào danh sách các bộ gõ active. Mỗi khi muốn gõ tiếng Việt, nhấn tổ hợp phím <kbd>Super</kbd> + <kbd>Space</kbd> (<kbd>Super</kbd> thông thường là phím có logo Windows ở giữa phím <kbd>Alt</kbd> và <kbd>Ctrl</kbd>).
+Logout và login một lần để IBus nhận plugin mới cài. Sau đó vào **Settings > Text Entry**, nhấn dấu cộng và chọn Unikey để thêm vào danh sách các bộ gõ active. Mỗi khi muốn gõ tiếng Việt, nhấn tổ hợp phím <kbd>Super</kbd> + <kbd>Space</kbd> (<kbd>Super</kbd> thông thường là phím có logo Windows ở giữa phím <kbd>Alt</kbd> và <kbd>Ctrl</kbd>).
 
-TODO: Thêm hình.
+[[/img/text_entry.png]]
+[[/img/text_entry_add_unikey.png]]
 
 ## AVIM
 
