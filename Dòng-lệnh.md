@@ -33,15 +33,18 @@ gedit /etc/default/grub
 
 Shell mặc định của Ubuntu là Bash, sử dụng các phím tắt giống với của Emacs:
 
-- <kbd>Ctrl</kbd> + <kbd>C</kbd>: dừng lệnh đang chạy
-- <kbd>Ctrl</kbd> + <kbd>D</kbd>: thoát terminal (literally là nó gửi một ký tự EOF, nếu bạn học lập trình sẽ hiểu)
-- <kbd>Ctrl</kbd> + <kbd>A</kbd> hoặc <kbd>Home</kbd>: về đầu dòng
-- <kbd>Ctrl</kbd> + <kbd>E</kbd> hoặc <kbd>End</kbd>: về cuối dòng
-- <kbd>Alt</kbd> + <kbd>B</kbd>: nhảy con trỏ 1 từ về phía trước (từ là các đoạn text phân cách bằng dấu cách), rất tiện để nhảy qua các option của một lệnh dài
-- <kbd>Alt</kbd> + <kbd>F</kbd>: nhảy con trỏ 1 từ về phía sau
-- <kbd>Alt</kbd> + <kbd>D</kbd>: xóa 1 từ đằng sau con trỏ
-- <kbd>Alt</kbd> + <kbd>Backspace</kbd>: xóa 1 từ đằng trước con trỏ
-- <kbd>Ctrl</kbd> + <kbd>R</kbd>: tìm kiếm trong history. Chỉ cần gõ một vài ký tự của một lệnh đã dùng, nhấn Ctrl + R liên tục đến khi tìm thấy đúng lệnh đó rồi Enter để chạy nó.
+
+Phím tắt | Ý nghĩa
+--- | ---
+<kbd>Ctrl</kbd> + <kbd>C</kbd>| dừng lệnh đang chạy
+<kbd>Ctrl</kbd> + <kbd>D</kbd>| thoát terminal (literally là nó gửi một ký tự EOF, nếu bạn học lập trình sẽ hiểu)
+<kbd>Ctrl</kbd> + <kbd>A</kbd> hoặc <kbd>Home</kbd>| về đầu dòng
+<kbd>Ctrl</kbd> + <kbd>E</kbd> hoặc <kbd>End</kbd>| về cuối dòng
+<kbd>Alt</kbd> + <kbd>B</kbd>| nhảy con trỏ 1 từ về phía trước (từ là các đoạn text phân cách bằng dấu cách), rất tiện để nhảy qua các option của một lệnh dài
+<kbd>Alt</kbd> + <kbd>F</kbd>| nhảy con trỏ 1 từ về phía sau
+<kbd>Alt</kbd> + <kbd>D</kbd>| xóa 1 từ đằng sau con trỏ
+<kbd>Alt</kbd> + <kbd>Backspace</kbd>| xóa 1 từ đằng trước con trỏ
+<kbd>Ctrl</kbd> + <kbd>R</kbd>| tìm kiếm trong history. Chỉ cần gõ một vài ký tự của một lệnh đã dùng, nhấn Ctrl + R liên tục đến khi tìm thấy đúng lệnh đó rồi Enter để chạy nó.
 
 ```
 TODO Viết về console và phân biệt vs terminal
