@@ -1,6 +1,6 @@
 Đặc trưng của các hệ điều hành dòng Unix như Ubuntu là giao diện dòng lệnh hết sức linh hoạt. Nếu bạn dùng Ubuntu mà chỉ dùng giao diện đồ họa thì đã bỏ qua rất nhiều rồi.
 
-Để bắt đầu dùng dòng lệnh, bạn bật ứng dụng Terminal lên bằng cách ấn nút biểu tượng Ubuntu ở góc trên bên phải, gõ vào Terminal, hoặc nhấn tổ hợp phím tắt <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>T</kbd>. Ngoài ra cũng có thể xem cách bật console bên dưới.
+Để bắt đầu dùng dòng lệnh, bạn bật ứng dụng Terminal lên bằng cách ấn nút biểu tượng Ubuntu ở góc trên bên trái, gõ vào Terminal, hoặc nhấn tổ hợp phím tắt <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>T</kbd>. Ngoài ra cũng có thể xem cách bật console bên dưới.
 
 Ở đây bạn sẽ thấy xuất hiện một cửa sổ màu tím đậm, một dòng chữ nhắc và một con trỏ nhấp nháy. Gõ `ls` (list - lệnh liệt kê file trong thư mục hiện tại) và nhấn Enter, bạn sẽ thấy hiện ra danh sách các tập tin và thư mục ở vị trí hiện tại (thư mục nhà riêng Home, `~/`).
 
