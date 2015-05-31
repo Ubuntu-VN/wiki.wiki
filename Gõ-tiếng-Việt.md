@@ -38,6 +38,26 @@ bằng
 Kết quả cuối cùng như ở link sau: https://gist.github.com/lewtds/14ca841f7331126ad66b.
 Restart IBus hoặc logout/login.
 
+## Fcitx Unikey
+
+Fcitx (đọc là `[ˈfaɪtɪks]`) cũng là một phần mềm quản lý bộ gõ tương tự như IBus. Theo chúng tôi thấy thì dùng ổn định hơn phiên bản hiện tại của IBus Unikey nhưng lại khó cài đặt hơn một chút.
+
+```bash
+# Cài đặt
+sudo apt-get install fcitx-unikey
+
+# Config cho hệ thống dùng fcitx thay cho ibus.
+# Nếu sau này muốn đổi lại dùng ibus thì chạy tương tự.
+im-config -n fcitx
+
+# Nếu bạn dùng Ubuntu 14.04 hoặc một distro dựa trên
+# bản đó thì phải cài thủ công một file nữa do gói 
+# cài đặt của repo bị thiếu.
+sudo wget https://raw.githubusercontent.com/fcitx/fcitx-unikey/ccffd3b77b78312f135f3958c9a4db7e98562e11/src/fcitx-unikey.desc -O /usr/share/fcitx/configdesc/fcitx-unikey.desc
+```
+
+Log out/Log in sẽ thấy biểu tượng Fcitx ở trên khay hệ thống, chọn **Configure**. Sau đó nhấn dấu cộng , bỏ chọn **Only Show Current Language** và tìm Unikey trong danh sách. Phím tắt mặc định của Fcitx là <kbd>Ctrl</kbd>+<kbd>Space</kbd>.
+
 ## AVIM
 
 Nếu tất cả các phương án trên đều không được thì có thể cài tạm bộ gõ AVIM dưới dạng extension có thể chạy trên Firefox, Chrome, Thunderbird và một số ứng dụng khác của Mozilla.
