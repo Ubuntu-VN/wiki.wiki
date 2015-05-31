@@ -4,9 +4,9 @@ TODO: VLC, Clementine, Audacious
 
 ## mpv
 
-![mpv logo](/img/mpv_logo.png) __mpv__ là một chương trình xem phim và chơi nhạc miễn phí mã nguồn mở. __mpv__ là một rẽ nhánh của dự án MPlayer và mplayer2. Nó kế thừa những tính năng đã có từ trước đồng thời phát triển thêm nhiều tính năng vượt trội khác.
+[[/img/mpv_logo.png]] __mpv__ là một chương trình xem phim và chơi nhạc miễn phí mã nguồn mở. __mpv__ là một rẽ nhánh của dự án MPlayer và mplayer2. Nó kế thừa những tính năng đã có từ trước đồng thời phát triển thêm nhiều tính năng vượt trội khác.
 
-[mpv screenshot](/img/mpv_screenshot.jpg)
+[[/img/mpv_screenshot.jpg]]
 
 ### Cài đặt mpv
 
