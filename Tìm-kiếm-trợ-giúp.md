@@ -2,7 +2,7 @@
 
 ### Help
 
-Nhấn F1 khi đang ở desktop để mở ra chương trình Help của Ubuntu. Nó sẽ hướng dẫn bạn về các tính năng cơ bản nhất của Ubuntu (cụ thể là giao diện Unity).
+Nhấn <kbd>F1</kbd> khi đang ở desktop để mở ra chương trình Help của Ubuntu. Nó sẽ hướng dẫn bạn về các tính năng cơ bản nhất của Ubuntu (cụ thể là giao diện Unity).
 
 ### Man page
 
