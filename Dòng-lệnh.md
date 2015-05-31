@@ -9,14 +9,17 @@
 Mặc định khi cài đặt bình thường thì Ubuntu có hệ thống phân quyền khá chặt. Bạn là người dùng bình thường và chỉ có thể chỉnh sửa các tập tin và thiết lập của chính mình thôi, không chỉnh được của cả hệ thống. Có một người dùng có quyền cao nhất là người dùng root có thể làm được tất cả mọi thứ. Khi cài đặt phần mềm hay thiết lập hệ thống thì ta thỉnh thoảng phải mượn quyền root bằng cách thêm `sudo` vào đầu lệnh như sau:
 
 ```bash
-# Lệnh này sẽ báo Permission denied vì bạn không có quyền xem các file của root
+# Lệnh này sẽ báo Permission denied vì bạn không có quyền
+# xem các file của root
 ls /root
 
-# Nhưng thêm sudo thì được
+# Nhưng thêm sudo thì được.
 sudo ls /root
 ```
 
-Nếu bạn đang tinh chỉnh nhiều thứ một lúc và không muốn phải gõ sudo liên tục thì có thể dùng `sudo -i` một lần để trở thành root cho cả session:
+Khi dùng sudo, bạn sẽ được hỏi mật khẩu, cứ gõ vào rồi nhấn Enter. Mật khẩu sẽ không hiển thị theo kiểu dấu sao như thông thường.
+
+Nếu bạn đang tinh chỉnh nhiều thứ một lúc và không muốn phải gõ `sudo` liên tục thì có thể dùng `sudo -i` một lần để trở thành root cho cả session:
 
 ```bash
 # Sau khi chạy lệnh này thì shell của bạn sẽ trở thành shell của root
@@ -30,10 +33,15 @@ gedit /etc/default/grub
 
 Shell mặc định của Ubuntu là Bash, sử dụng các phím tắt giống với của Emacs:
 
-- Ctrl + A: về đầu dòng
-- Ctrl + A: về cuối dòng
-- Alt + D: xóa 1 từ đằng sau con trỏ
-- Alt + Backspace: xóa 1 từ đằng trước con trỏ
+- <kbd>Ctrl</kbd> + <kbd>C</kbd>: dừng lệnh đang chạy
+- <kbd>Ctrl</kbd> + <kbd>D</kbd>: thoát terminal (literally là nó gửi một ký tự EOF, nếu bạn học lập trình sẽ hiểu)
+- <kbd>Ctrl</kbd> + <kbd>A</kbd> hoặc <kbd>Home</kbd>: về đầu dòng
+- <kbd>Ctrl</kbd> + <kbd>E</kbd> hoặc <kbd>End</kbd>: về cuối dòng
+- <kbd>Alt</kbd> + <kbd>B</kbd>: nhảy con trỏ 1 từ về phía trước (từ là các đoạn text phân cách bằng dấu cách), rất tiện để nhảy qua các option của một lệnh dài
+- <kbd>Alt</kbd> + <kbd>F</kbd>: nhảy con trỏ 1 từ về phía sau
+- <kbd>Alt</kbd> + <kbd>D</kbd>: xóa 1 từ đằng sau con trỏ
+- <kbd>Alt</kbd> + <kbd>Backspace</kbd>: xóa 1 từ đằng trước con trỏ
+- <kbd>Ctrl</kbd> + <kbd>R</kbd>: tìm kiếm trong history. Chỉ cần gõ một vài ký tự của một lệnh đã dùng, nhấn Ctrl + R liên tục đến khi tìm thấy đúng lệnh đó rồi Enter để chạy nó.
 
 ```
 TODO Viết về console và phân biệt vs terminal
