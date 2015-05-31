@@ -4,6 +4,8 @@
 
 Ở đây bạn sẽ thấy xuất hiện một cửa sổ màu tím đậm, một dòng chữ nhắc và một con trỏ nhấp nháy. Gõ `ls` (list - lệnh liệt kê file trong thư mục hiện tại) và nhấn Enter, bạn sẽ thấy hiện ra danh sách các tập tin và thư mục ở vị trí hiện tại (thư mục nhà riêng Home, `~/`).
 
+[[/img/terminal.png]]
+
 ### Cấu trúc cây thư mục
 
 > **TODO:** To be written
