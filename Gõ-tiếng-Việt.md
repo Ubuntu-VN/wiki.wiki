@@ -56,7 +56,7 @@ im-config -n fcitx
 sudo wget https://raw.githubusercontent.com/fcitx/fcitx-unikey/ccffd3b77b78312f135f3958c9a4db7e98562e11/src/fcitx-unikey.desc -O /usr/share/fcitx/configdesc/fcitx-unikey.desc
 ```
 
-Log out/Log in sẽ thấy biểu tượng bàn phím của Fcitx ở trên khay hệ thống, chọn **Configure**. Sau đó nhấn dấu cộng , bỏ chọn **Only Show Current Language** và tìm Unikey trong danh sách.
+Log out/Log in sẽ thấy biểu tượng bàn phím của Fcitx ở trên khay hệ thống, chọn **Configure**. Sau đó nhấn dấu cộng, bỏ chọn **Only Show Current Language** và tìm Unikey trong danh sách.
 
 [[/img/fcitx_config.png]]
 
