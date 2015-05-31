@@ -4,6 +4,14 @@
 
 Ở đây bạn sẽ thấy xuất hiện một cửa sổ màu tím đậm, một dòng chữ nhắc và một con trỏ nhấp nháy. Gõ `ls` (list - lệnh liệt kê file trong thư mục hiện tại) và nhấn Enter, bạn sẽ thấy hiện ra danh sách các tập tin và thư mục ở vị trí hiện tại (thư mục nhà riêng Home, `~/`).
 
+### Cấu trúc cây thư mục
+
+> **TODO:** To be written
+
+### Permission của tập tin
+
+> **TODO:** To be written
+
 ### Chạy lệnh với quyền root bằng sudo
 
 Mặc định khi cài đặt bình thường thì Ubuntu có hệ thống phân quyền khá chặt. Bạn là người dùng bình thường và chỉ có thể chỉnh sửa các tập tin và thiết lập của chính mình thôi, không chỉnh được của cả hệ thống. Có một người dùng có quyền cao nhất là người dùng root có thể làm được tất cả mọi thứ. Khi cài đặt phần mềm hay thiết lập hệ thống thì ta thỉnh thoảng phải mượn quyền root bằng cách thêm `sudo` vào đầu lệnh như sau:
