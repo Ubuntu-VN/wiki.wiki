@@ -35,7 +35,7 @@ Quá trình cài đặt sẽ tự động cập nhật các thư viện cần th
 
 ### Một số phím tắt của mpv
 
-`TODO: /img/mpv_bindings_compressed.png`
+[[/img/mpv_bindings_compressed.png]]
 
 ### Một số script hữu dụng cho mpv
 
