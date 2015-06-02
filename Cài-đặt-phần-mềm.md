@@ -3,9 +3,9 @@
 Ubuntu Software Center (USC) là một Trung tâm ứng dụng (kho ứng dụng) của Ubuntu, tương tự như Apple Apps Store trên iOS hay Google Play Store (CH Play) trên Android. Hầu hết các phần mềm trên Ubuntu đều có thể cài đặt dễ dàng thông qua USC theo các bước sau:
 
 Bước 1: Mở USC.
-# Click vào Dashboard trên thanh Laucher bên trái.
-# Gõ vào ô tìm kiếm: Ubuntu Software Center.
-# Click vào biểu tượng USC hình cái túi màu vàng cam xuất hiện trên Dashboard.
+### Click vào Dashboard trên thanh Laucher bên trái.
+### Gõ vào ô tìm kiếm: Ubuntu Software Center.
+### Click vào biểu tượng USC hình cái túi màu vàng cam xuất hiện trên Dashboard.
 
 Bước 2: Tìm ứng dụng cần cài đặt.
 # Trong cửa sổ của USC bạn có thể tìm kiếm ứng dụng bằng cách gõ tên ứng dụng vào ô tìm kiếm.
