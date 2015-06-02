@@ -1,3 +1,17 @@
+Có khá nhiều cách đề cài đặt phần mềm trên Ubuntu và việc cài đặt nhìn chung là dễ dàng, bài này sẽ chỉ cho bạn cách để làm điều đó.
+
+Mặc định, nhiều phần mềm tiện ích đã được cài đặt sẵn với Ubuntu. Tuy nhiên, bạn có thể cần một số phần mềm khác để phục vụ một mục đích cụ thể hoặc đơn thuần bạn chỉ muốn thử một phần mềm thay thế cho một phàn mềm nào đó đã được cài đặt. Nói cách khác, bạn cần phần mềm mới.
+
+Nếu bạn muốn biết một số thông tin về những gì xảy ra khi bạn cài đặt phần mềm (nhiều khi đơn giản là phần kỹ thuật), bạn có thể đọc phần [Gói phần mềm và Quản lý gói phần mềm](#Gói phần mềm và Quản lý gói phần mềm) trong Ubuntu. Nếu bạn chỉ muốn cài đặt chương trình mới, bạn có thể đi ngay vào phần [Cài đặt](#Cài đặt).
+
+#Gói phần mềm và Quản lý gói phần mềm
+
+```
+TODO To be written
+```
+
+#Cài đặt
+
 ## Dùng Ubuntu Software Center
 
 Ubuntu Software Center (USC) là một Trung tâm ứng dụng (kho ứng dụng) của Ubuntu, tương tự như Apple Apps Store trên iOS hay Google Play Store (CH Play) trên Android. Hầu hết các phần mềm trên Ubuntu đều có thể cài đặt dễ dàng thông qua USC theo các bước sau:
@@ -40,6 +54,9 @@ sudo apt-get install firefox
 
 # Gỡ cài đặt
 sudo apt-get remove firefox
+
+# Hoặc để gỡ và xóa toàn bộ config
+sudo apt-get purge firefox
 ```
 
 Nếu bạn không biết chính xác tên gói thì có thể dùng `apt-cache search` để tìm kiếm:
@@ -54,6 +71,15 @@ Liệt kê danh sách file của một gói đã cài:
 ```
 dpkg -L firefox | less
 ```
+
+Ngoài ra do **Ubuntu** cũng là một hệ điều hành dựa trên **[Debian](https://github.com/Debian)** bạn có thể tải các gọi phần mềm của Debian(với đuôi \*.deb) về máy và cài đặt mà không cần sử dụng **apt** hay **synaptic**, khi đó bạn sẽ sử dụng lệnh như sau:
+
+```bash
+#ví dụ bạn cần cài đặt Google Chrome
+sudo dpkg -i google-chrome-stable_current_amd64.deb
+```
+
+Một các khác bạn cũng có thể cài đặt một phần mềm hỗ trợ là GDebi để cài đặt từ tệp \*.deb, bạn chỉ cần mở thư mục chưa tệp deb bằng trình quản lý tệp tin và chạy tệp \*.deb bằng GDebi.
 
 ## Một số vấn đề với apt
 
