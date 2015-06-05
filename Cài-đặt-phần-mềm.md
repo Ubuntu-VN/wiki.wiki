@@ -6,9 +6,36 @@ Nếu bạn muốn biết một số thông tin về những gì xảy ra khi b�
 
 #Gói phần mềm và Quản lý gói phần mềm
 
-```
-TODO To be written
-```
+Nhìn chung Ubuntu có một hệ thống quản lý gói cài đặt khá hoàn thiện phục vụ cho việc cài đặt, nâng cấp, cấu hình hoặc gỡ bỏ các ứng dụng
+
+Một số công cụ được cài đặt sẵn trong Ubuntu nhằm mục đích quản lý các gói ứng dụng, từ các dòng lệnh đơn giản  có thể lập trình tự động phục vụ cho công việc quản lý hệ thống đến những giao diện đồ họa đẹp mắt dành cho các người dùng phổ thông.
+
+## Mở đầu
+
+Hệ thống quản lý gói của Ubuntu cũng tương đồng với các hệ thống quản lý gói của các hệ điều hành GNU/Linux khác. Các gói  đã cài đặt chứa tất cả các tệp cần thiết , metadata và  hướng dẫn phục vụ cho việc cài đặt một gói cụ thể hoặc thậm chí một ứng dụng trên Ubuntu. 
+
+Gói cài đặt của các ứng dụng trên Ubuntu nói riêng và Debian nói chung đều có phần mở rộng \*.deb. Và bạn có thể tải các tệp này từ bất kì đâu, từ các repo online của Ubuntu, các gói mà các nhà phát triển build và phát hành hay thậm chí bạn có thể copy từ một người bạn nào đó.
+
+Nhìn chung thì ít có gói phần mềm nào tồn tại độc lập mà không liên quan đến gói khác, một quan hệ phổ biến là `dependencies`, có nghĩa một gói này không thể cài đặt mà thiếu gói kia. Ví dụ bạn không thể cài đặt ``vim`` mà không có gói ``vim-common`` chẳng hạn, tất nhiên một số hệ thống quản lý gói của Ubuntu sẽ tự động cài đặt các gói cần thiết trước khi cài đặt phần mềm.
+
+##dpkg
+
+*dpkg* chính là công cụ quản lý gói của các hệ điều hành dựa trên Debian mà Ubuntu là một trong số đó, nó có thể cài đặt, nâng cấp, cấu hình và gỡ bỏ các gói phần mềm, nhưng nó không thể tự đông tải về và cài đặt các gói phụ thuộc (dependencies). Nhìn chung thì việc cài đặt hay nâng cấp gói bằng dpkg khá phức tạp thậm chí việc gỡ cài đặt bằng ``dpkg -r``  được khuyến cáo không nên sử dụng, giả sử như bạn gỡ gói ``vim-common`` ở trên có thể dẫn đến việc ``vim`` không hoạt động chính xác. Tốt nhất bạn nên sử dụng một hệ thống quản lý gói thực sự dưới dây để giữ cho hệ thống của bạn hoạt động một cách thống nhất.
+
+Chi tiết về ``dpkg`` bạn có thể tham khảo cách sử dụng [[Tìm kiếm trợ giúp]].
+
+##apt
+
+*APT* - Advanced Package Tool, cũng tương tự như *dpkg*, nhưng *dpkg* chỉ thực hiện hành động cài đặt, gỡ bỏ, cấu hình trên các gói riêng lể, apt quản lý cả về quan hệ (đặc biệt là quan hệ phụ thuộc) giữa các gói với nhau, cũng như tìm kiếm các gói nâng cấp (phiên bản mới hơn).
+
+Nhìn chung apt cũng dựa trên dpkg, các hành động gỡ bỏ, cài đặt, nâng cấp đều sử dụng dpkg và apt sắp xếp trình tự các gói trước sau theo một thứ tự tốt nhất.
+
+Có khá nhiều ứng dụng để bạn làm việc với apt:
+
+* *apt-get*: một ứng dụng được cài đặt sẵn trong Ubuntu, trong các bài hướng dẫn sau đây, ``apt-get`` sẽ được sử dụng như một tùy chọn mặc định.
+* *aptitude*: giống ``apt-get``, nhưng dễ dàng sử dụng và thân thiện hơn, ``aptitude`` và ``apt-get`` sử dụng chung kho gói cài đặt.
+* *[apt-fast](https://github.com/ilikenwf/apt-fast)*: một phần mềm shell script, phần quản lý gói có thể sử dụng ``apt-get`` cũng như ``aptitude`` nhưng có thể cải thiện thời gian cài đặt ứng dụng bằng việc tải nhiều gói đồng thời một lúc, khá giống với IDM chia tệp ra thành nhiều phần nhỏ, ``apt-fast`` tải các gói nhỏ cùng một lúc sau đó sử dụng logic của ``apt-get`` hay ``aptitude`` để thực hiện cài đặt.
+
 
 #Cài đặt
 
