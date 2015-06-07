@@ -38,6 +38,12 @@ bằng
 Kết quả cuối cùng như ở link sau: https://gist.github.com/lewtds/14ca841f7331126ad66b.
 Restart IBus hoặc logout/login.
 
+### Lỗi gõ "qúa", "gìa" với Firefox
+
+Nếu bạn bị hiện tượng như trên khi gõ với Firefox thì làm như sau:
+
+Dùng phím tắt để bật IBus Unikey, nhấn trái chuột vào biểu tượng Unikey trên tray, chọn **Options > Full setup...**. Ở cửa sổ mở ra, đánh dấu chọn **Enable macro** rồi nhấn **OK**.
+
 ## Fcitx Unikey
 
 Fcitx (đọc là `[ˈfaɪtɪks]`) cũng là một phần mềm quản lý bộ gõ tương tự như IBus. Theo chúng tôi thấy thì dùng ổn định hơn phiên bản hiện tại của IBus Unikey nhưng lại khó cài đặt hơn một chút.
