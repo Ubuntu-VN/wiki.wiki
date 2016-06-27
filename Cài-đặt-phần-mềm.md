@@ -38,6 +38,8 @@ Có khá nhiều ứng dụng để bạn làm việc với apt:
 
 
 #Cài đặt
+## Dùng Ubuntu Software ( Mặc định trong Ubuntu 16.04)
+Từ bản 16.04 ubuntu đã bỏ Ubuntu Software Center(USC) mặc định thay bằng Ubuntu Software. So với USC Ubuntu Software nhẹ và mượt hơn khá nhiều. Ubuntu Software thực chất là Gnome Software được phát triển cùng Gnome 3. Giao diện Ubuntu Software khá đơn giản và dễ sử dụng 
 
 ## Dùng Ubuntu Software Center
 
@@ -62,6 +64,9 @@ Bước 3: Cài ứng dụng.
 Lưu ý:
 * Trong quá trình USC đang cài đặt một ứng dụng, bạn có thể tiếp tục chọn cài đặt các ứng dụng khác. Các ứng dụng bạn chọn sẽ được thêm vào hàng chờ và được cài đặt lần lượt.
 * Để hủy bỏ ứng dụng đang chờ cài đặt, bạn click vào nút x màu đỏ cạnh tiến trình cài đặt ứng dụng.
+
+## Dùng Ubuntu Software ( Mặc định trong Ubuntu 16.04)
+Từ bản 16.04 ubuntu đã bỏ Ubuntu Software Center(USC) mặc định thay bằng Ubuntu Software. So với USC Ubuntu Software nhẹ và mượt hơn khá nhiều. Ubuntu Software thực chất là Gnome Software được phát triển cùng Gnome 3. Giao diện Ubuntu Software khá đơn giản và dễ sử dụng tương tự như CH Play của android và Ubuntu Software Center![Ubuntu Software trong Ubuntu 16.04](http://images.techhive.com/images/article/2015/08/ubuntu-software-center-paid-apps-100609201-large.png)
 
 ## Hệ thống gói phần mềm
 
@@ -109,6 +114,7 @@ sudo dpkg -i google-chrome-stable_current_amd64.deb
 Một các khác bạn cũng có thể cài đặt một phần mềm hỗ trợ là GDebi để cài đặt từ tệp \*.deb, bạn chỉ cần mở thư mục chưa tệp deb bằng trình quản lý tệp tin và chạy tệp \*.deb bằng GDebi.
 
 ## Một số vấn đề với apt
+
 
 ```
 TODO To be written
