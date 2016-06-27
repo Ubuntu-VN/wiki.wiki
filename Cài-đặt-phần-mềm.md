@@ -38,8 +38,7 @@ Có khá nhiều ứng dụng để bạn làm việc với apt:
 
 
 #Cài đặt
-## Dùng Ubuntu Software ( Mặc định trong Ubuntu 16.04)
-Từ bản 16.04 ubuntu đã bỏ Ubuntu Software Center(USC) mặc định thay bằng Ubuntu Software. So với USC Ubuntu Software nhẹ và mượt hơn khá nhiều. Ubuntu Software thực chất là Gnome Software được phát triển cùng Gnome 3. Giao diện Ubuntu Software khá đơn giản và dễ sử dụng 
+
 
 ## Dùng Ubuntu Software Center
 
